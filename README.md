@@ -37,13 +37,13 @@ Full-Stack Software Engineer with 3+ years of experience building and shipping p
 <!--START_SECTION:waka-->
 
 ```rust
-From: 20 July 2024 - To: 01 December 2026
+From: 20 July 2024 - To: 03 December 2026
 
-Total Time: 2,465 hrs 1 min
+Total Time: 2,465 hrs 38 mins
 
-TypeScript                    1,440 hrs             ██████████████▒░░░░░░░░░░   57.76 %
-Java                          567 hrs 38 mins       █████▓░░░░░░░░░░░░░░░░░░░   22.77 %
-JavaScript                    56 hrs 16 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.26 %
+TypeScript                    1,440 hrs 35 mins     ██████████████▒░░░░░░░░░░   57.77 %
+Java                          567 hrs 38 mins       █████▓░░░░░░░░░░░░░░░░░░░   22.76 %
+JavaScript                    56 hrs 18 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.26 %
 XML                           51 hrs 31 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.07 %
 Bash                          45 hrs 49 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.84 %
 ```
